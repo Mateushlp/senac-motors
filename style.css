@@ -1,0 +1,265 @@
+body {
+    margin: 0
+}
+
+.inicio {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    background-color: #1522B2;
+    color: white;
+    padding: 10px;
+
+}
+
+.icons {
+    height: 20px;
+    align-items: center;
+}
+
+.segundo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1522B2;
+    color: #ffff;
+    font-size: 30px;
+}
+
+.img-logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    background-color: orange;
+    border-radius: 5px;
+    height: 50px;
+}
+
+.textos h2,
+.textos p {
+    margin: 0;
+
+}
+
+.textos p {
+    font-size: 0.9rem;
+    color: #ffff;
+}
+
+.navegacao ul {
+    display: flex;
+    justify-content: right;
+    gap: 20px;
+    list-style: none;
+    text-decoration: none;
+    margin: 0;
+    padding: 0;
+    color: #ffff;
+}
+
+.navegacao ul a {
+    text-decoration: none;
+    color: #ffff;
+    font-size: 20px;
+}
+
+.linha3 {
+
+    background-image: url(./img/fundo.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 400px;
+    color: #ffff;
+    text-align: center;
+}
+
+.text {
+    display: flex;
+    justify-content: flex-start;
+    font-size: 15px;
+    border-radius: 10px;
+    
+}
+
+.linha3 h2 {
+    background: orange;
+    border-radius: 3px;
+
+}
+
+.linha3 h1 {
+    font-size: 30px;
+    font-weight: 10px;
+    text-transform: uppercase;
+}
+
+.linha3  .oferta{
+    background-color: orange;
+    color: #ffff;
+    font-size: 25px;
+    border-bottom: 30px;
+    border-radius: 20px;
+   width:  360px;
+
+}
+
+.linha4 {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-around;
+    gap: 10px;
+    background-color: #1522B2;
+    color: #ffff;
+}
+
+.linha5 h2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.linha5 h3 {
+    text-transform: uppercase;
+    color: orange;
+    font-size: medium;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.linha6 {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+.linha7 {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+.produto {
+    width: 250px;
+    height: 250px;
+    border-radius: 8px;
+}
+
+
+
+.caixa {
+    background-color: white;
+    border: 1px solid black;
+    width: 250px;
+    border-radius: 12px;
+    margin: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+
+
+.caixa1 {
+    background-color: white;
+    border: 1px solid black;
+    width: 250px;
+    border-radius: 12px;
+    margin: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+
+
+button {
+    margin: 12px;
+    width: 80%;
+    height: 32px;
+    background-color: orange;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 18px;
+    color: white
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    background-color: #1522B2;
+    color: #ffff;
+   
+}
+
+.f1 h1 {
+    font-size: 25px;
+    font-weight: bold;
+    color: orange;
+    margin: 2px;
+    padding: 3px;
+}
+
+.f1 p {
+    font-size: 20px;
+    margin: 2px;
+    padding: 3px;
+}
+
+.f2 h1 {
+    font-size: 25px;
+    font-weight: bold;
+    color: orange;
+    margin: 2px;
+    padding: 3px;
+}
+
+footer ul {
+    gap: 20px;
+    list-style: none;
+    text-decoration: none;
+    margin: 0;
+    padding: 0;
+    color: #ffff;
+}
+
+footer ul a {
+    text-decoration: none;
+    color: #ffff;
+    ;
+    font-size: 20px;
+}
+
+.f3 h1 {
+    font-size: 25px;
+    font-weight: bold;
+    color: orange;
+    margin: 2px;
+    padding: 3px;
+}
+
+.texto {
+    
+    font-size: 20px;
+    margin: 2px;
+    padding: 3px;
+}
+
+.final{
+    background-color: #1522B2;
+    color: #ffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+}
